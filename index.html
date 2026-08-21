@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>егор с. inc. — разрабатываем сайты под задачи вашего бизнеса</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="header" id="top">
+  <div class="wrap header__inner">
+    <a class="logo" href="#top">егор с. <span>inc.</span></a>
+
+    <nav class="nav" id="nav">
+      <a href="#works">работы</a>
+      <a href="#services">услуги</a>
+      <a href="#process">о процессе</a>
+      <a href="#contacts">контакты</a>
+    </nav>
+
+    <a class="btn btn--primary btn--sm header__cta" href="#brief">
+      создать проект <span class="arrow">→</span>
+    </a>
+
+    <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="wrap hero__grid">
+
+    <div class="hero__copy">
+      <span class="pill"><i class="dot"></i>web design / landing pages</span>
+
+      <h1 class="h-display">Разрабатываем<br>сайты под задачи<br>вашего бизнеса</h1>
+
+      <p class="lead">
+        Прозрачный процесс, фиксированные сроки<br>
+        и понятный результат. Вы всегда в курсе,<br>
+        на каком этапе ваш проект.
+      </p>
+
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#brief">создать проект <span class="arrow">→</span></a>
+        <a class="btn btn--ghost" href="#contacts">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 12a8 8 0 0 1-8 8H7l-4 3 1.2-4.2A8 8 0 1 1 21 12Z"/></svg>
+          задать вопрос
+        </a>
+      </div>
+    </div>
+
+    <!-- signature: 3D панель личного кабинета -->
+    <div class="hero__visual" aria-hidden="true">
+      <div class="glow"></div>
+      <div class="dash">
+        <div class="dash__bar">
+          <span class="dash__logo">егор с. inc.</span>
+          <span class="dash__dots"><i></i><i></i><i></i></span>
+        </div>
+
+        <div class="dash__body">
+          <aside class="dash__side">
+            <div class="side__item is-active"><span class="side__ico"></span><b>Проекты</b></div>
+            <div class="side__item"><span class="side__ico"></span><b class="blur">Клиенты</b></div>
+            <div class="side__item"><span class="side__ico"></span><b class="blur">Задачи</b></div>
+            <div class="side__item"><span class="side__ico"></span><b class="blur">Файлы</b></div>
+            <div class="side__item"><span class="side__ico"></span><b class="blur">Оплаты</b></div>
+          </aside>
+
+          <div class="dash__main">
+            <div class="panel panel--project">
+              <span class="panel__label">Проект</span>
+              <p class="panel__title">doiki.com</p>
+              <span class="status"><i></i>active</span>
+
+              <div class="panel panel--nested">
+                <span class="panel__label">Задачи</span>
+                <ul class="tasks">
+                  <li><span class="check"></span><i class="blur">Собрать структуру</i></li>
+                  <li><span class="check"></span><i class="blur">Прототип главной</i></li>
+                  <li><span class="check"></span><i class="blur">Дизайн-концепт</i></li>
+                  <li><span class="check"></span><i class="blur">Вёрстка блоков</i></li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="dash__col">
+              <div class="panel">
+                <span class="panel__label">Прогресс</span>
+                <p class="panel__big">65%</p>
+                <div class="bar"><span style="--w:65%"></span></div>
+              </div>
+
+              <div class="panel">
+                <span class="panel__label">Файлы</span>
+                <ul class="files">
+                  <li><span class="file-ic"></span>Дизайн.fig</li>
+                  <li><span class="file-ic"></span>Презентация.pdf</li>
+                  <li><span class="file-ic"></span>Тексты.docx</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- преимущества -->
+  <div class="wrap">
+    <ul class="perks" id="services">
+      <li>
+        <span class="perk__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h4"/></svg></span>
+        <p><b>прозрачный процесс</b><span>и этапы работы</span></p>
+      </li>
+      <li>
+        <span class="perk__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></span>
+        <p><b>фиксированные сроки</b><span>и стоимость</span></p>
+      </li>
+      <li>
+        <span class="perk__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="9" r="3.4"/><path d="M5 20c1.4-3.4 4-5 7-5s5.6 1.6 7 5"/></svg></span>
+        <p><b>личный кабинет</b><span>и контроль прогресса</span></p>
+      </li>
+      <li>
+        <span class="perk__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="8"/><path d="M12 16v-5M12 8.2v.1"/></svg></span>
+        <p><b>поддержка после</b><span>запуска сайта</span></p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= ПРОЦЕСС ================= -->
+<section class="section" id="process">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="h-sec">Как мы работаем</h2>
+      <span class="pill"><i class="dot"></i>4 простых шага</span>
+    </div>
+
+    <ol class="steps">
+      <li class="step">
+        <span class="step__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 12a8 8 0 0 1-8 8H7l-4 3 1.2-4.2A8 8 0 1 1 21 12Z"/></svg></span>
+        <span class="step__num">01</span>
+        <h3>Обсуждение</h3>
+        <p>погружаемся в ваш бизнес<br>и задачи</p>
+      </li>
+      <li class="step">
+        <span class="step__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m4 20 1-4L16.5 4.5a2.1 2.1 0 0 1 3 3L8 19l-4 1Z"/></svg></span>
+        <span class="step__num">02</span>
+        <h3>Дизайн и прототип</h3>
+        <p>создаём структуру и<br>визуальный стиль</p>
+      </li>
+      <li class="step">
+        <span class="step__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m9 8-5 4 5 4M15 8l5 4-5 4"/></svg></span>
+        <span class="step__num">03</span>
+        <h3>Разработка</h3>
+        <p>вёрстка, адаптив и<br>интеграция</p>
+      </li>
+      <li class="step">
+        <span class="step__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3c3.5 2.2 5.5 6 5.5 10l-2.4 2.4h-6.2L6.5 13C6.5 9 8.5 5.2 12 3Z"/><path d="M9 18c-1 1.6-1 3-1 3s1.6-.2 3-1M15 18c1 1.6 1 3 1 3s-1.6-.2-3-1"/></svg></span>
+        <span class="step__num">04</span>
+        <h3>Запуск и поддержка</h3>
+        <p>запускаем сайт и остаёмся<br>на связи</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= РАБОТЫ ================= -->
+<section class="section" id="works">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="h-sec">Примеры работ</h2>
+      <span class="pill"><i class="dot"></i>кейсы проектов</span>
+    </div>
+  </div>
+
+  <div class="carousel" data-carousel>
+    <button class="nav-btn nav-btn--prev" data-prev aria-label="Предыдущий кейс"><span class="arrow">←</span></button>
+    <button class="nav-btn nav-btn--next" data-next aria-label="Следующий кейс"><span class="arrow">→</span></button>
+
+    <div class="rail" data-rail>
+      <article class="case">
+        <div class="case__shot case__shot--a">
+          <span class="shot__bar"><i>mamaegora</i><i class="blur">о нас · услуги · цены</i></span>
+          <p class="shot__h">mamaegora.com</p>
+          <p class="shot__sub blur">я мамаед</p>
+          <span class="shot__glow"></span>
+        </div>
+        <div class="case__meta">
+          <span class="status status--wip"><i></i>on-going</span>
+          <p class="case__name">mamaegora.com <span class="status status--wip"><i></i>on-going</span></p>
+          <p class="case__desc">лендинг, контент, адаптация<br>под телефон</p>
+          <ul class="tags"><li>лендинг</li><li>адаптив</li><li>контент</li></ul>
+        </div>
+      </article>
+
+      <article class="case">
+        <div class="case__shot case__shot--b">
+          <span class="shot__bar"><i>DOIKI</i><i class="blur">старт · кейсы · контакты</i></span>
+          <p class="shot__h shot__h--brand">DOIKI</p>
+          <p class="shot__sub">Сайт для вашего<br>бизнеса</p>
+          <span class="shot__glow"></span>
+        </div>
+        <div class="case__meta">
+          <span class="status"><i></i>active</span>
+          <p class="case__name">doiki.com <span class="status"><i></i>active</span></p>
+          <p class="case__desc">лендинг, контент, адаптация<br>под телефон</p>
+          <ul class="tags"><li>лендинг</li><li>адаптив</li><li>интеграция</li></ul>
+        </div>
+      </article>
+
+      <article class="case">
+        <div class="case__shot case__shot--c">
+          <span class="shot__bar"><i>Госуслуги</i><i class="blur">услуги · помощь</i></span>
+          <p class="shot__h shot__h--sm">Госуслуги —<br>без очередей<br>и лишних шагов</p>
+          <span class="shot__phone"></span>
+        </div>
+        <div class="case__meta">
+          <span class="status status--done"><i></i>done</span>
+          <p class="case__name">gosuslugi.ru <span class="status status--done"><i></i>done</span></p>
+          <p class="case__desc">редизайн, мобильная версия<br>и навигация</p>
+          <ul class="tags"><li>редизайн</li><li>mobile</li><li>ux/ui</li></ul>
+        </div>
+      </article>
+
+      <article class="case">
+        <div class="case__shot case__shot--d">
+          <span class="shot__bar"><i>kofein</i><i class="blur">меню · доставка</i></span>
+          <p class="shot__h shot__h--sm">Кофейня<br>с доставкой<br>за 20 минут</p>
+          <span class="shot__glow"></span>
+        </div>
+        <div class="case__meta">
+          <span class="status status--done"><i></i>done</span>
+          <p class="case__name">kofein.ru <span class="status status--done"><i></i>done</span></p>
+          <p class="case__desc">магазин, оплата картой<br>и корзина</p>
+          <ul class="tags"><li>e-commerce</li><li>оплата</li><li>адаптив</li></ul>
+        </div>
+      </article>
+
+      <article class="case">
+        <div class="case__shot case__shot--e">
+          <span class="shot__bar"><i>atelier</i><i class="blur">портфолио · запись</i></span>
+          <p class="shot__h shot__h--sm">Ателье<br>с онлайн-записью</p>
+          <span class="shot__glow"></span>
+        </div>
+        <div class="case__meta">
+          <span class="status status--wip"><i></i>on-going</span>
+          <p class="case__name">atelier-nord.ru <span class="status status--wip"><i></i>on-going</span></p>
+          <p class="case__desc">портфолио, запись онлайн<br>и календарь</p>
+          <ul class="tags"><li>сайт-визитка</li><li>запись</li><li>crm</li></ul>
+        </div>
+      </article>
+    </div>
+
+    <div class="dots" data-dots></div>
+  </div>
+</section>
+
+<!-- ================= АНКЕТА ================= -->
+<section class="section section--brief" id="brief">
+  <div class="wrap">
+    <div class="brief__top">
+      <div class="brief__copy">
+        <h2 class="h-display h-display--md">Расскажите о<br>своем проекте <span class="pill pill--inline"><i class="dot"></i>начало сотрудничества</span></h2>
+        <p class="lead lead--sm">
+          Перед началом работы я прошу заполнить небольшую анкету. Это помогает сразу<br>
+          понять задачи, оценить сроки и стоимость разработки.
+        </p>
+      </div>
+
+      <div class="stack" aria-hidden="true">
+        <span class="stack__card stack__card--3"></span>
+        <span class="stack__card stack__card--2"></span>
+        <span class="stack__card stack__card--1">
+          <i class="stack__line"></i><i class="stack__line"></i><i class="stack__line"></i>
+        </span>
+      </div>
+    </div>
+
+    <h3 class="h-sub">Что будет после отправки?</h3>
+
+    <ul class="after">
+      <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><b>01</b><p>я внимательно<br>изучу вашу анкету</p></li>
+      <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><b>02</b><p>при необходимости<br>уточню детали</p></li>
+      <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><b>03</b><p>пришлю предварительную<br>оценку</p></li>
+      <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><b>04</b><p>свяжусь с вами<br>в течение 24 часов</p></li>
+    </ul>
+
+    <div class="brief__cta">
+      <a class="btn btn--primary btn--soft" href="start.html">обсудить проект <span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ОТЗЫВЫ ================= -->
+<section class="section" id="reviews">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="h-sec">Отзывы</h2>
+      <span class="pill"><i class="dot"></i>клиенты</span>
+    </div>
+  </div>
+
+  <div class="carousel carousel--flat" data-carousel>
+    <button class="nav-btn nav-btn--prev" data-prev aria-label="Предыдущий отзыв"><span class="arrow">←</span></button>
+    <button class="nav-btn nav-btn--next" data-next aria-label="Следующий отзыв"><span class="arrow">→</span></button>
+
+    <div class="rail" data-rail>
+      <figure class="review">
+        <figcaption>
+          <span class="ava"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="9" r="3.2"/><path d="M5.5 19.5c1.3-3 3.8-4.5 6.5-4.5s5.2 1.5 6.5 4.5"/></svg></span>
+          <b>Иван Иванов</b>
+          <span class="stars">★★★★★</span>
+        </figcaption>
+        <blockquote>Сайт собрали за три недели, без сдвигов по срокам. Всё было видно в личном кабинете: какой этап идёт, что осталось. Правки вносили в тот же день, объясняли, почему одно решение лучше другого.</blockquote>
+        <p class="review__src">отзыв взят с «ххх»-платформы</p>
+      </figure>
+
+      <figure class="review">
+        <figcaption>
+          <span class="ava"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="9" r="3.2"/><path d="M5.5 19.5c1.3-3 3.8-4.5 6.5-4.5s5.2 1.5 6.5 4.5"/></svg></span>
+          <b>Анна Петрова</b>
+          <span class="stars">★★★★★</span>
+        </figcaption>
+        <blockquote>Заявок с сайта стало заметно больше уже в первый месяц. Отдельное спасибо за мобильную версию — раньше половина клиентов уходила с телефона, теперь заказы идут оттуда.</blockquote>
+        <p class="review__src">отзыв взят с «ххх»-платформы</p>
+      </figure>
+
+      <figure class="review">
+        <figcaption>
+          <span class="ava"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="9" r="3.2"/><path d="M5.5 19.5c1.3-3 3.8-4.5 6.5-4.5s5.2 1.5 6.5 4.5"/></svg></span>
+          <b>Сергей Волков</b>
+          <span class="stars">★★★★★</span>
+        </figcaption>
+        <blockquote>Пришёл с одной страницей на конструкторе и кучей вопросов. Разложили по полочкам, что нужно бизнесу, а что лишнее. После запуска не пропали: помогли с аналитикой и текстами.</blockquote>
+        <p class="review__src">отзыв взят с «ххх»-платформы</p>
+      </figure>
+
+      <figure class="review">
+        <figcaption>
+          <span class="ava"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="9" r="3.2"/><path d="M5.5 19.5c1.3-3 3.8-4.5 6.5-4.5s5.2 1.5 6.5 4.5"/></svg></span>
+          <b>Марина Гусева</b>
+          <span class="stars">★★★★★</span>
+        </figcaption>
+        <blockquote>Смета не менялась по ходу работы — сколько обсудили на старте, столько и вышло. Это редкость. Сроки тоже держали, финальную сборку отдали на день раньше.</blockquote>
+        <p class="review__src">отзыв взят с «ххх»-платформы</p>
+      </figure>
+    </div>
+
+    <div class="dots" data-dots></div>
+  </div>
+</section>
+
+<!-- ================= КОНТАКТЫ ================= -->
+<section class="section" id="contacts">
+  <div class="wrap">
+    <div class="head head--tight">
+      <h2 class="h-sec">Как с нами связаться</h2>
+      <span class="pill"><i class="dot"></i>связь</span>
+    </div>
+    <p class="head__note">Отправьте нам заявку!</p>
+
+    <div class="contacts">
+      <div class="card card--contacts">
+        <dl>
+          <div><dt>рабочая почта</dt><dd><a href="mailto:hello@egor-inc.ru">hello@egor-inc.ru</a></dd></div>
+          <div><dt>телефон</dt><dd><a href="tel:+79990000000">+7 999 000-00-00</a></dd></div>
+          <div><dt>адрес</dt><dd>Москва, проспект Вернадского, 6</dd></div>
+          <div><dt>телеграм</dt><dd><a href="#contacts">@egor_s_inc</a></dd></div>
+        </dl>
+      </div>
+
+      <div class="cta">
+        <span class="cta__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8.5 7H17v8.5"/></svg></span>
+        <div>
+          <h3>Готовы обсудить ваш проект?</h3>
+          <p>Ответьте на несколько вопросов — система поможет<br>сформировать задачу и рассчитать стоимость.</p>
+          <a class="btn btn--primary btn--soft" href="#brief">создать проект <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <div class="footer__brand">
+      <a class="logo" href="#top">егор с. <span>inc.</span></a>
+      <p>© 2025</p>
+    </div>
+
+    <nav class="footer__nav">
+      <a href="#works">работы</a>
+      <a href="#services">услуги</a>
+      <a href="#process">о процессе</a>
+      <a href="#contacts">контакты</a>
+    </nav>
+
+    <div class="socials">
+      <a href="#contacts" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 4 3 11l5 2 2 6 3-4 5 4 3-15Z"/></svg></a>
+      <a href="#contacts" aria-label="ВКонтакте"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.6 16.4c-5 0-8-3.5-8.1-9.2h2.5c.1 4.2 2 6 3.4 6.4V7.2h2.4v3.6c1.4-.2 2.9-1.8 3.4-3.6h2.4c-.4 2.2-1.9 3.8-3 4.4 1.1.5 2.8 1.9 3.5 4.8h-2.7c-.5-1.7-1.8-3-3.6-3.2v3.2h-.2Z"/></svg></a>
+      <a href="mailto:hello@egor-inc.ru" aria-label="Почта"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="account.js"></script>
+</body>
+</html>

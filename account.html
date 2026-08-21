@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Личный кабинет — егор с. inc.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="cabinet.css">
+</head>
+<body class="cab">
+
+<!-- ================= ВЕРХНЯЯ ПАНЕЛЬ ================= -->
+<header class="topbar">
+  <a class="logo" href="index.html">егор с. <span>inc.</span></a>
+
+  <button class="topbar__burger" type="button" id="sideToggle" aria-label="Меню кабинета" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+
+  <div class="topbar__right">
+    <button class="tb-btn" type="button" id="bell">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 9a6 6 0 1 0-12 0c0 5-2 6.5-2 6.5h16S18 14 18 9Z"/><path d="M10.5 19.5a2 2 0 0 0 3 0"/></svg>
+      Уведомления
+      <i class="tb-btn__dot"></i>
+    </button>
+
+    <button class="tb-btn" type="button" data-support>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.5 11.5a7.5 7.5 0 0 1-7.5 7.5H7.6L3.5 21.8l1.1-4A7.5 7.5 0 1 1 20.5 11.5Z"/></svg>
+      Чат поддержки
+    </button>
+
+    <div class="user" id="user">
+      <button class="user__btn" type="button" aria-expanded="false" aria-controls="userMenu">
+        <span class="user__ava" id="userAva">И</span>
+        <span class="user__id"><b id="userName">Иван Петров</b><i id="userMail">ivan@mail.ru</i></span>
+        <svg class="user__chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m7 10 5 5 5-5"/></svg>
+      </button>
+
+      <div class="user__menu" id="userMenu" hidden>
+        <button type="button" data-nav="profile">Профиль</button>
+        <button type="button" data-nav="settings">Настройки</button>
+        <a href="index.html">На сайт</a>
+        <button type="button" class="user__out" data-logout>Выйти</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="cab__body">
+
+  <!-- ================= БОКОВОЕ МЕНЮ ================= -->
+  <aside class="side" id="side">
+    <nav class="side__nav">
+      <button class="side__link is-on" type="button" data-nav="project">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3.5" y="4" width="17" height="16" rx="2"/><path d="M3.5 9h17M9 9v11"/></svg>
+        Мои проекты
+      </button>
+
+      <button class="side__link" type="button" data-nav="chat">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.5 11.5a7.5 7.5 0 0 1-7.5 7.5H7.6L3.5 21.8l1.1-4A7.5 7.5 0 1 1 20.5 11.5Z"/></svg>
+        Сообщения
+        <span class="side__badge">3</span>
+      </button>
+
+      <button class="side__link" type="button" data-nav="files">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3.5 7.5a2 2 0 0 1 2-2h3.4l2 2.4h7.6a2 2 0 0 1 2 2v8.6a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2z"/></svg>
+        Файлы
+      </button>
+
+      <button class="side__link" type="button" data-nav="pay">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3 10h18"/></svg>
+        Платежи
+      </button>
+
+      <button class="side__link" type="button" data-nav="profile">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="9" r="3.2"/><path d="M5.5 19.5c1.3-3 3.8-4.5 6.5-4.5s5.2 1.5 6.5 4.5"/></svg>
+        Профиль
+      </button>
+
+      <button class="side__link" type="button" data-nav="settings">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-2.7 1.1v.3a2 2 0 1 1-4 0v-.2a1.6 1.6 0 0 0-2.8-1.1l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1A1.6 1.6 0 0 0 3.5 14H3a2 2 0 1 1 0-4h.2A1.6 1.6 0 0 0 4.3 7.2l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1A1.6 1.6 0 0 0 9.9 3.5V3a2 2 0 1 1 4 0v.2a1.6 1.6 0 0 0 2.7 1.1l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0 1.1 2.7h.3a2 2 0 1 1 0 4h-.2a1.6 1.6 0 0 0-1.2 1.2Z"/></svg>
+        Настройки
+      </button>
+    </nav>
+
+    <div class="side__foot">
+      <div class="side__help">
+        <b>Нужна помощь?</b>
+        <p>Если у вас возникли вопросы по проекту — напишите нам.</p>
+        <button class="btn btn--outline btn--wide" type="button" data-support>
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.5 11.5a7.5 7.5 0 0 1-7.5 7.5H7.6L3.5 21.8l1.1-4A7.5 7.5 0 1 1 20.5 11.5Z"/></svg>
+          Чат поддержки
+        </button>
+      </div>
+
+      <button class="side__out" type="button" data-logout>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 16.5V19a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v2.5"/><path d="M10 12h11m0 0-3-3m3 3-3 3"/></svg>
+        Выйти
+      </button>
+
+      <p class="side__copy"><b>егор с. inc.</b><br>© 2025</p>
+    </div>
+  </aside>
+
+  <!-- ================= КОНТЕНТ ================= -->
+  <main class="cab__main" id="view"></main>
+</div>
+
+<script src="cabinet.js"></script>
+</body>
+</html>
